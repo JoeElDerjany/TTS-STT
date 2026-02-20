@@ -1,0 +1,5 @@
+# Model files
+*.onnx
+*.bin
+whisper.cpp/models/
+piper/models/
